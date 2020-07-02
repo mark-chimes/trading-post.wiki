@@ -1,0 +1,1 @@
+Create Spinning Rays with CSS3 Animations & JavaScript: https://davidwalsh.name/javascript-spin
